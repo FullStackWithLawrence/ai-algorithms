@@ -333,7 +333,7 @@ urllib3==2.8.0
     # via
     #   kaggle
     #   requests
-virtualenv==21.15.8
+virtualenv==21.19.0
     # via
     #   pre-commit
     #   tox
