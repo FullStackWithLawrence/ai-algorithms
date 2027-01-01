@@ -41,7 +41,7 @@ fastjsonschema==2.22.3
     # via nbformat
 fonttools==4.68.0
     # via matplotlib
-idna==3.20
+idna==3.22
     # via requests
 ipykernel==7.4.0
     # via -r requirements/in/base.in
