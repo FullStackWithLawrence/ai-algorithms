@@ -222,7 +222,7 @@ pydocstringformatter==1.0.0
     # via -r requirements/in/local.in
 pyflakes==4.1.0
     # via flake8
-pygments==2.21.0
+pygments==2.21.1
     # via
     #   ipython
     #   ipython-pygments-lexers
