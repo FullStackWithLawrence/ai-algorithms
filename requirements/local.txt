@@ -86,7 +86,7 @@ ipykernel==7.4.0
     # via -r requirements/in/base.in
 ipython==9.18.1
     # via ipykernel
-ipython-pygments-lexers==1.1.1
+ipython-pygments-lexers==1.2.0
     # via ipython
 isort==9.0.2
     # via
